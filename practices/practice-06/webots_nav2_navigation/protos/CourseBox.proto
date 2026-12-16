@@ -1,0 +1,36 @@
+#VRML_SIM R2025a utf8
+
+PROTO CourseBox [
+  field SFVec3f translation 0 0 0
+  field SFVec3f size 1 0.1 0.4
+  field SFColor color 0.5 0.5 0.5
+  field SFFloat mass 1
+  field SFString name "box"
+]
+{
+  Solid {
+    translation IS translation
+    name IS name
+
+    children [
+      Shape {
+        appearance PBRAppearance {
+          baseColor IS color
+          roughness 1
+          metalness 0
+        }
+        geometry Box {
+          size IS size
+        }
+      }
+    ]
+
+    boundingObject Box {
+      size IS size
+    }
+
+    physics Physics {
+      mass IS mass
+    }
+  }
+}
