@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot name="supervisor">
+  <webots>
+    <plugin type="webots_nav2_navigation.ground_truth.GroundTruth" />
+  </webots>
+</robot>
